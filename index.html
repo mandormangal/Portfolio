@@ -1,0 +1,272 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Personal Portfolio Website - Easy Tutorials</title>
+    <link rel="stylesheet" href="main.css">
+    <script src="https://kit.fontawesome.com/2e2709a7c2.js" crossorigin="anonymous"></script>
+
+    <head>
+
+    </head>
+
+</head>
+
+<body>
+    <div id="header">
+        <div class="container">
+            <nav>
+                <img src="images/logo1.png" class="logo" alt="">
+                <ul id="sidemenu">
+                    <li><a href="#header">Home</a></li>
+                    <li><a href="#about">About</a></li>
+                    <li><a href="#services">Service</a></li>
+                    <li><a href="#portfolio">Project</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                    <i class="fas fa-times" onclick="closemenu()"></i>
+                </ul>
+                <i class="fas fa-bars" onclick="openmenu()"></i>
+            </nav>
+            <div class="header-text">
+                <p>Web Developer</p>
+                <h1>Hi, I'm <span>Mangal Mandor</span><br></h1>
+                <p class="add-para">A passionate developer crafting clean, modern, and user-friendly websites<br>with
+                    creative, functional solutions.</p>
+            </div>
+            <img src="images/first2.png" id="first-img">
+        </div>
+    </div>
+    <!-- -------------------------about----------------------------------- -->
+    <div id="about">
+        <div class="container">
+            <div class="row">
+                <div class="about-col-1">
+                    <img src="images/user2.png" alt="">
+                </div>
+                <div class="about-col-2">
+                    <h1 class="sub-title">About Me</h1>
+                    <p id="about-text">Welcome to my portfolio. I am magnal mandor. I am an enthusiastic web developer
+                        with a strong
+                        interest in front-end and back-end technologies. I have hands-on experience with HTML, CSS,
+                        JavaScript, and Node.js, and I am constantly working
+                        to
+                        improve my skills. With good communication and problem-solving abilities, I aim to contribute to
+                        teams where I can grow as a developer while building impactful digital solutions.
+                    </p>
+
+                    <div class="tab-titles">
+                        <p class="tab-links active-link" onclick="opentab('skills')">Skills</p>
+                        <p class="tab-links" onclick="opentab('education')">Education</p>
+                        <p class="tab-links" onclick="opentab('experience')">Hobbies</p>
+                    </div>
+                    <div class="tab-contents active-tab" id="skills">
+                        <ul>
+                            <li><span>Languages</span><br>C, C++, Python</li>
+                            <li><span>Technologies</span><br>MERN, OPPs, SQL</li>
+                            <li><span>Soft Skill</span><br>Proficient Communication</li>
+                        </ul>
+                    </div>
+                    <div class="tab-contents" id="experience">
+                        <ul>
+                            <li><span>Reading Books</span><br>Gained knowledge and brodened my prespective</li>
+                            <li><span>Playing Cricket</span><br>Taught me discipline and teamwork</li>
+                            <!-- <li><span></span><br>desgining web app</li> -->
+                        </ul>
+                    </div>
+                    <div class="tab-contents" id="education">
+                        <ul>
+                            <li><span>Degree</span><br>B.Tech-CSE</li>
+                            <li><span>Year</span><br>2021-2025</li>
+                            <li><span>College</span><br>Mahakal Institute of Technology, Ujjain</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <!-- -------------services----------------------- -->
+    <div id="services">
+        <div class="container">
+            <h1 class="sub-title">My Services</h1>
+            <div class="services-list">
+                <div>
+                    <i class="fa-solid fa-code"></i>
+                    <h2>Front-end Development</h2>
+                    <p>Building responsive, user-friendly, and modern websites using HTML, CSS, JavaScript, and
+                        frameworks.</p>
+                    <a href="#">Know more</a>
+                </div>
+                <div>
+                    <i class="fa-solid fa-server"></i>
+
+                    <h2>Back-end Development</h2>
+                    <p>Creating secure and scalable server-side applications, APIs, and handling business logic with
+                        Node.js/Express.</p>
+                    <a href="#">Know more</a>
+                </div>
+                <div>
+                    <i class="fa-solid fa-database"></i>
+
+                    <h2>Database Management</h2>
+                    <p>Designing and managing databases (MySQL, MongoDB), ensuring data security, and writing optimized
+                        queries.</p>
+                    <a href="#">Know more</a>
+                </div>
+            </div>
+        </div>
+    </div>
+    <!-- -----------portfolio-------------- -->
+    <div id="portfolio">
+        <div class="container">
+            <h1 class="sub-title">My Work</h1>
+            <div class="work-list">
+                <div class="work">
+                    <img src="images/work-1.png" alt="">
+                    <div class="layer">
+                        <h3>Social Media</h3>
+                        <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Qui, architecto! Aliquid, commodi.
+                        </p>
+                        <a href="#"><i class="fa-solid fa-up-right-from-square"></i></a>
+                    </div>
+                </div>
+                <div class="work">
+                    <img src="images/work-2.png" alt="">
+                    <div class="layer">
+                        <h3>Music App</h3>
+                        <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Qui, architecto! Aliquid, commodi.
+                        </p>
+                        <a href="#"><i class="fa-solid fa-up-right-from-square"></i></a>
+                    </div>
+                </div>
+                <div class="work">
+                    <img src="images/work-3.png" alt="">
+                    <div class="layer">
+                        <h3>Shppping App</h3>
+                        <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Qui, architecto! Aliquid, commodi.
+                        </p>
+                        <a href="#"><i class="fa-solid fa-up-right-from-square"></i></a>
+                    </div>
+                </div>
+            </div>
+            <a href="#" class="btn">See more</a>
+        </div>
+    </div>
+
+    <!-- ----------contact------------ -->
+
+    <div id="contact">
+        <div class="container">
+            <div class="row">
+                <div class="contact-left">
+                    <h1 class="sub-title">Contact Me</h1>
+                    <p><i class="fa-solid fa-paper-plane"></i>mangalmandor8910@gmail.com</p>
+                    <p><i class="fa-solid fa-square-phone"></i>+91 7987859286</p>
+                    <div class="social-icons">
+
+                        <a href="mailto:mangalmandor8910@gmail.com"><i class="fa-solid fa-envelope"></i></a>
+                        <a href="https://www.linkedin.com/in/mangal-mandor-096300243/"><i
+                                class="fa-brands fa-linkedin-in"></i> </i></a>
+                        <a href="https://github.com/mangal-mandor"><i class="fa-brands fa-github"></i></a>
+                        <a href="https://wa.me/917987859286"><i class="fa-brands fa-whatsapp"> </i></a>
+                    </div>
+                    <a href="https://drive.google.com/uc?export=download&id=1KGmrtgC4wgn8WpwJt1YhuCz2savS6v4T"
+                        class="btn btn2 btn3" id="downloadBtn">Download CV</a>
+
+                </div>
+                <div class="contact-right">
+                    <form name="submit-to-google-sheet">
+                        <input type="text" name="Name" placeholder="Your Name" required>
+                        <input type="email" name="Email" placeholder="Your Email" required>
+                        <textarea name="Message" rows="6" placeholder="Your Message"></textarea>
+                        <button type="submit" id="myBtn" class="btn btn2" >Submit</button>
+                    </form>
+                    <span id="msg"></span>
+                </div>
+            </div>
+        </div>
+        <div class="copyright">
+            <p>Copyright © 2025</p>
+
+        </div>
+    </div>
+
+    <script>
+        var tabliknks = document.getElementsByClassName("tab-links");
+        var tabcontents = document.getElementsByClassName("tab-contents");
+        function opentab(tabname) {
+            for (tabliknk of tabliknks) {
+                tabliknk.classList.remove("active-link")
+            }
+            for (tabcontent of tabcontents) {
+                tabcontent.classList.remove("active-tab")
+            }
+            event.currentTarget.classList.add("active-link")
+            document.getElementById(tabname).classList.add("active-tab")
+        }
+    </script>
+
+    <script>
+
+        var sidemenu = document.getElementById("sidemenu");
+
+        function openmenu() {
+            sidemenu.style.right = "0";
+        }
+
+        function closemenu() {
+            sidemenu.style.right = "-200px";
+        }
+
+    </script>
+
+    <script>
+        const scriptURL = 'https://script.google.com/macros/s/AKfycbzCwLqC0WmGO-PD0pgab3GOSBt25EB3sIcam4N-HIRXwBYts_1EQ3GTfshpdddu5njf/exec'
+        const form = document.forms['submit-to-google-sheet']
+        const msg = document.getElementById("msg")
+
+        form.addEventListener('submit', e => {
+            e.preventDefault()
+            fetch(scriptURL, { method: 'POST', body: new FormData(form) })
+                .then(response => {
+            msg.innerHTML = "Message sent successfully!";
+            setTimeout(() => {
+                msg.innerHTML = "";
+            }, 5000);
+            form.reset();
+        })
+                .catch(error => console.error('Error!', error.message))
+        })
+    </script>
+
+    <script>
+  const btn = document.getElementById("myBtn");
+
+  btn.addEventListener("click", function () {
+    this.classList.add("clicked");
+
+    setTimeout(() => {
+      this.classList.remove("clicked");
+    }, 200); // remove after 0.5s
+  });
+  
+</script>
+
+    <script>
+  const btnD = document.getElementById("downloadBtn");
+
+  btnD.addEventListener("click", function () {
+    this.classList.add("clicked");
+
+    setTimeout(() => {
+      this.classList.remove("clicked");
+    }, 200); // remove after 0.5s
+  });
+  
+</script>
+
+</body>
+
+</html>
